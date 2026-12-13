@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "super-metroid-snes-toolkit",
+  "name": "Super Metroid Co-op Kit",
+  "system": "SNES",
+  "edition": "USA v1.0",
+  "mode": "2-4 players explore Zebes together with shared ability gating and boss tracking",
+  "requirements": "Super Metroid USA v1.0 ROM, SNES emulator or recontracted PC port, Node 24.10+",
+  "players": [2, 3, 4],
+  "repository": "cooptheclassics/super-metroid-snes-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
